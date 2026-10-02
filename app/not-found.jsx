@@ -13,14 +13,14 @@ export default function NotFound() {
   return (
     <>
       <Header />
-      <main id="ana-icerik" className="flex min-h-screen flex-col items-center justify-center bg-gradient-to-b from-anthracite-950 via-anthracite-900 to-anthracite-800 px-6 pt-24 text-center">
-        <span className="text-sm font-semibold uppercase tracking-widest text-wheat-400">
+      <main id="ana-icerik" className="flex min-h-screen flex-col items-center justify-center bg-gradient-to-b from-cream-50 via-cream-100 to-cream-50 px-6 pt-24 text-center">
+        <span className="text-sm font-semibold uppercase tracking-widest text-wheat-600">
           404
         </span>
-        <h1 className="font-display mt-3 text-3xl font-extrabold tracking-tight text-cream-50 sm:text-4xl">
+        <h1 className="font-display mt-3 text-3xl font-extrabold tracking-tight text-anthracite-900 sm:text-4xl">
           Aradığınız Sayfa Bulunamadı
         </h1>
-        <p className="mx-auto mt-4 max-w-md text-base leading-relaxed text-cream-300/90">
+        <p className="mx-auto mt-4 max-w-md text-base leading-relaxed text-anthracite-700/90">
           Bu bağlantı taşınmış ya da hiç var olmamış olabilir. Anasayfaya
           dönerek sektörlerimize ve iletişim bilgilerimize ulaşabilirsiniz.
         </p>

@@ -51,7 +51,7 @@ const fadeUp = {
 
 export default function HakkimizdaOzeti() {
   return (
-    <section id="kurumsal-ozet" className="bg-anthracite-950 px-6 py-20 md:py-28">
+    <section id="kurumsal-ozet" className="bg-cream-50 px-6 py-20 md:py-28">
       <div className="mx-auto grid max-w-6xl gap-14 lg:grid-cols-5 lg:items-start lg:gap-10">
         {/* Sol: kurumsal hikaye */}
         <motion.div
@@ -61,14 +61,14 @@ export default function HakkimizdaOzeti() {
           variants={fadeUp}
           className="lg:col-span-3"
         >
-          <span className="text-sm font-semibold uppercase tracking-widest text-wheat-400">
+          <span className="text-sm font-semibold uppercase tracking-widest text-wheat-600">
             Kurumsal
           </span>
-          <h2 className="font-display mt-3 text-3xl font-bold tracking-tight text-cream-50 md:text-4xl">
+          <h2 className="font-display mt-3 text-3xl font-bold tracking-tight text-anthracite-900 md:text-4xl">
             Sivas'ın Köklerinden Güç Alan Bir Sanayi Grubu
           </h2>
 
-          <p className="mt-6 max-w-xl text-base leading-relaxed text-cream-300/90">
+          <p className="mt-6 max-w-xl text-base leading-relaxed text-anthracite-700/90">
             1974'te lojistikle başlayan, 1998'de Şimşekler Grup çatısı
             altında resmileşen yolculuğumuz bugün buğday unundan lojistiğe,
             inşaattan akaryakıt ve depoculuğa uzanan beş farklı sektörde
@@ -77,7 +77,7 @@ export default function HakkimizdaOzeti() {
             şekilde attık.
           </p>
 
-          <p className="mt-4 max-w-xl text-base leading-relaxed text-cream-300/90">
+          <p className="mt-4 max-w-xl text-base leading-relaxed text-anthracite-700/90">
             Sivas Un, Şimşekler Lojistik, NEXUS Sivas, Şimşekler Akaryakıt ve
             Balkır Tarım Ürünleri çatımız altında, tek bir ortak ilkeyle
             hareket ediyoruz: güvenilir, kaliteli ve sürdürülebilir üretim.
@@ -85,7 +85,7 @@ export default function HakkimizdaOzeti() {
 
           <Link
             href="/kurumsal"
-            className="group mt-8 inline-flex items-center gap-2 text-sm font-semibold text-wheat-400 transition-colors hover:text-wheat-300"
+            className="group mt-8 inline-flex items-center gap-2 text-sm font-semibold text-wheat-600 transition-colors hover:text-wheat-300"
           >
             Devamını Oku
             <ArrowRight
@@ -106,14 +106,14 @@ export default function HakkimizdaOzeti() {
               whileInView="visible"
               viewport={{ once: true, amount: 0.4 }}
               variants={fadeUp}
-              className="flex items-start gap-4 rounded-2xl border border-cream-100/10 bg-cream-100/[0.03] p-5 backdrop-blur-md transition-colors duration-300 hover:border-cream-100/20 hover:bg-cream-100/[0.06]"
+              className="flex items-start gap-4 rounded-2xl border border-anthracite-900/10 bg-anthracite-950/[0.035] p-5 backdrop-blur-md transition-colors duration-300 hover:border-anthracite-900/20 hover:bg-anthracite-950/[0.06]"
             >
-              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-wheat-500/10 text-wheat-400 ring-1 ring-wheat-500/25">
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-wheat-500/10 text-wheat-600 ring-1 ring-wheat-500/25">
                 <d.Icon size={18} aria-hidden="true" />
               </span>
               <div>
-                <h3 className="text-sm font-semibold text-cream-50">{d.baslik}</h3>
-                <p className="mt-1 text-sm leading-relaxed text-cream-400">
+                <h3 className="text-sm font-semibold text-anthracite-900">{d.baslik}</h3>
+                <p className="mt-1 text-sm leading-relaxed text-cream-600">
                   {d.aciklama}
                 </p>
               </div>

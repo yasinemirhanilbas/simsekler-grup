@@ -20,7 +20,7 @@ import { ChevronLeft, ChevronRight, Package } from "lucide-react";
  * renklendirme sitenin geri kalanında zaten kullanılan sade dile çekildi:
  * parlak degrade/glow ve dolgu rozetler kaldırıldı, bunun yerine Özellikler
  * kartlarıyla ve sayfa başlığındaki sektör rozetiyle birebir aynı
- * "bg-cream-100/[0.03] border-cream-100/10" kart zemini ve soluk
+ * "bg-anthracite-950/[0.035] border-anthracite-900/10" kart zemini ve soluk
  * "bg-{accent}-500/15 text-{accent}-400 ring-1 ring-{accent}-500/30" rozet
  * stili kullanıldı. Dördüncü düzenlemede ok tuşları (‹ ›), başlığın altından
  * alınıp görselin tam sol/sağ kenarına, dikeyde ortalanmış şekilde
@@ -29,22 +29,22 @@ import { ChevronLeft, ChevronRight, Package } from "lucide-react";
 
 const ACCENT_CLASSES = {
   wheat: {
-    badge: "bg-wheat-500/15 text-wheat-400 ring-1 ring-wheat-500/30",
-    counter: "text-wheat-400",
+    badge: "bg-wheat-500/15 text-wheat-600 ring-1 ring-wheat-500/30",
+    counter: "text-wheat-600",
     activeThumb: "border-wheat-500/50 ring-2 ring-wheat-500/20",
-    nav: "border-cream-100/15 bg-anthracite-950/70 text-cream-100 hover:border-wheat-500/50 hover:text-wheat-400 hover:bg-anthracite-950/85",
+    nav: "border-anthracite-900/15 bg-cream-50/70 text-anthracite-800 hover:border-wheat-500/50 hover:text-wheat-600 hover:bg-cream-50/85",
   },
   terracotta: {
     badge: "bg-terracotta-500/15 text-terracotta-400 ring-1 ring-terracotta-500/30",
     counter: "text-terracotta-400",
     activeThumb: "border-terracotta-500/50 ring-2 ring-terracotta-500/20",
-    nav: "border-cream-100/15 bg-anthracite-950/70 text-cream-100 hover:border-terracotta-500/50 hover:text-terracotta-400 hover:bg-anthracite-950/85",
+    nav: "border-anthracite-900/15 bg-cream-50/70 text-anthracite-800 hover:border-terracotta-500/50 hover:text-terracotta-400 hover:bg-cream-50/85",
   },
   harvest: {
     badge: "bg-harvest-500/15 text-harvest-400 ring-1 ring-harvest-500/30",
     counter: "text-harvest-400",
     activeThumb: "border-harvest-500/50 ring-2 ring-harvest-500/20",
-    nav: "border-cream-100/15 bg-anthracite-950/70 text-cream-100 hover:border-harvest-500/50 hover:text-harvest-400 hover:bg-anthracite-950/85",
+    nav: "border-anthracite-900/15 bg-cream-50/70 text-anthracite-800 hover:border-harvest-500/50 hover:text-harvest-400 hover:bg-cream-50/85",
   },
 };
 
@@ -57,20 +57,20 @@ export default function UrunlerKatalogu({ urunler, accent = "wheat" }) {
   const git = (yon) => setIndex((i) => (i + yon + toplam) % toplam);
 
   return (
-    <section className="border-t border-cream-100/10 bg-anthracite-950 px-6 py-16 md:py-20">
+    <section className="border-t border-anthracite-900/10 bg-cream-50 px-6 py-16 md:py-20">
       <div className="mx-auto max-w-5xl">
         <div className="mb-12 text-center">
-          <span className="text-sm font-semibold uppercase tracking-widest text-wheat-400">
+          <span className="text-sm font-semibold uppercase tracking-widest text-wheat-600">
             Ürünlerimiz
           </span>
-          <h2 className="font-display mt-3 text-2xl font-bold tracking-tight text-cream-50 md:text-3xl">
+          <h2 className="font-display mt-3 text-2xl font-bold tracking-tight text-anthracite-900 md:text-3xl">
             {toplam} Farklı Un ve Yem Çeşidi
           </h2>
         </div>
 
         <div className="grid items-center gap-10 md:grid-cols-[0.9fr_1.1fr] md:gap-14">
           {/* Öne çıkan ürün görseli — kaydırma okları görselin sol/sağ kenarında */}
-          <div className="relative mx-auto flex aspect-square w-full max-w-sm items-center justify-center overflow-hidden rounded-2xl border border-cream-100/10 bg-cream-100/[0.03] backdrop-blur-md">
+          <div className="relative mx-auto flex aspect-square w-full max-w-sm items-center justify-center overflow-hidden rounded-2xl border border-anthracite-900/10 bg-anthracite-950/[0.035] backdrop-blur-md">
             <AnimatePresence mode="wait">
               <motion.div
                 key={urun.ad}
@@ -131,10 +131,10 @@ export default function UrunlerKatalogu({ urunler, accent = "wheat" }) {
                 exit={{ opacity: 0, y: -8 }}
                 transition={{ duration: 0.25, ease: "easeOut" }}
               >
-                <h3 className="font-display mt-2 text-2xl font-bold tracking-tight text-cream-50 md:text-3xl">
+                <h3 className="font-display mt-2 text-2xl font-bold tracking-tight text-anthracite-900 md:text-3xl">
                   {urun.ad}
                 </h3>
-                <p className="mt-3 flex items-center justify-center gap-1.5 text-sm font-medium text-cream-400 md:justify-start">
+                <p className="mt-3 flex items-center justify-center gap-1.5 text-sm font-medium text-cream-600 md:justify-start">
                   <Package size={14} aria-hidden="true" />
                   Net {urun.net}
                 </p>
@@ -151,7 +151,7 @@ export default function UrunlerKatalogu({ urunler, accent = "wheat" }) {
                   aria-label={u.ad}
                   aria-current={i === index}
                   className={`relative h-14 w-14 shrink-0 overflow-hidden rounded-xl border bg-cream-50 transition-all duration-300 ${
-                    i === index ? a.activeThumb : "border-cream-100/10 opacity-50 hover:opacity-90"
+                    i === index ? a.activeThumb : "border-anthracite-900/10 opacity-50 hover:opacity-90"
                   }`}
                 >
                   <Image src={u.gorsel} alt="" fill sizes="56px" className="object-contain p-1" />

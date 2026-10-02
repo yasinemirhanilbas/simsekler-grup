@@ -43,7 +43,7 @@ export default function Footer() {
   const yil = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-cream-100/10 bg-anthracite-950 px-6 pt-16">
+    <footer className="border-t border-anthracite-900/10 bg-cream-50 px-6 pt-16">
       <div className="mx-auto max-w-6xl">
         <div className="grid grid-cols-1 gap-12 md:grid-cols-[1.4fr_1fr_1fr]">
           {/* Logo + tagline + sosyal medya */}
@@ -57,7 +57,7 @@ export default function Footer() {
                 className="h-16 w-auto object-contain"
               />
             </Link>
-            <p className="mt-4 max-w-xs text-sm leading-relaxed text-cream-400">
+            <p className="mt-4 max-w-xs text-sm leading-relaxed text-cream-600">
               1998'den bu yana Sivas'ta; buğday unu, lojistik, inşaat,
               akaryakıt ve depoculuk sektörlerinde üretiyoruz.
             </p>
@@ -70,7 +70,7 @@ export default function Footer() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label={s.etiket}
-                  className="flex h-10 w-10 items-center justify-center rounded-lg border border-cream-100/10 text-cream-300 transition-colors duration-300 hover:border-wheat-500/40 hover:text-wheat-400"
+                  className="flex h-10 w-10 items-center justify-center rounded-lg border border-anthracite-900/10 text-cream-300 transition-colors duration-300 hover:border-wheat-500/40 hover:text-wheat-600"
                 >
                   <s.Icon size={17} aria-hidden="true" />
                 </a>
@@ -80,7 +80,7 @@ export default function Footer() {
 
           {/* Hızlı bağlantılar */}
           <div>
-            <h3 className="text-xs font-semibold uppercase tracking-widest text-wheat-400">
+            <h3 className="text-xs font-semibold uppercase tracking-widest text-wheat-600">
               Hızlı Bağlantılar
             </h3>
             <ul className="mt-4 flex flex-col gap-3">
@@ -88,7 +88,7 @@ export default function Footer() {
                 <li key={l.ad}>
                   <Link
                     href={l.href}
-                    className="text-sm text-cream-400 transition-colors hover:text-wheat-400"
+                    className="text-sm text-cream-600 transition-colors hover:text-wheat-600"
                   >
                     {l.ad}
                   </Link>
@@ -99,7 +99,7 @@ export default function Footer() {
 
           {/* Sektörlerimiz */}
           <div>
-            <h3 className="text-xs font-semibold uppercase tracking-widest text-wheat-400">
+            <h3 className="text-xs font-semibold uppercase tracking-widest text-wheat-600">
               Sektörlerimiz
             </h3>
             <ul className="mt-4 flex flex-col gap-3">
@@ -107,7 +107,7 @@ export default function Footer() {
                 <li key={m.ad}>
                   <Link
                     href={m.href}
-                    className="text-sm text-cream-400 transition-colors hover:text-wheat-400"
+                    className="text-sm text-cream-600 transition-colors hover:text-wheat-600"
                   >
                     {m.ad}
                   </Link>
@@ -118,7 +118,7 @@ export default function Footer() {
         </div>
 
         {/* Telif hakkı */}
-        <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-cream-100/10 py-6 text-xs text-cream-500 sm:flex-row">
+        <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-anthracite-900/10 py-6 text-xs text-anthracite-9000 sm:flex-row">
           <p>© {yil} Şimşekler Grup. Tüm hakları saklıdır.</p>
           <p className="text-cream-600">Sivas'ımızın Yükselen Değeri</p>
         </div>

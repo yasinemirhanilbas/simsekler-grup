@@ -77,16 +77,16 @@ function IstatistikKarti({ Icon, target, suffix = "", label, delay = 0, format =
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.4 }}
       transition={{ duration: 0.5, delay, ease: "easeOut" }}
-      className="flex flex-col items-center gap-3 rounded-2xl border border-cream-100/10 bg-cream-100/[0.03] px-4 py-7 text-center backdrop-blur-md"
+      className="flex flex-col items-center gap-3 rounded-2xl border border-anthracite-900/10 bg-anthracite-950/[0.035] px-4 py-7 text-center backdrop-blur-md"
     >
-      <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-wheat-500/10 text-wheat-400 ring-1 ring-wheat-500/25">
+      <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-wheat-500/10 text-wheat-600 ring-1 ring-wheat-500/25">
         <Icon size={20} aria-hidden="true" />
       </span>
-      <span className="text-3xl font-extrabold tracking-tight text-cream-50 sm:text-4xl">
+      <span className="text-3xl font-extrabold tracking-tight text-anthracite-900 sm:text-4xl">
         {gosterilenDeger}
-        <span className="text-wheat-400">{suffix}</span>
+        <span className="text-wheat-600">{suffix}</span>
       </span>
-      <span className="text-sm font-medium text-cream-400">{label}</span>
+      <span className="text-sm font-medium text-cream-600">{label}</span>
     </motion.div>
   );
 }
@@ -96,7 +96,7 @@ export default function SayilarlaBiz() {
   const lojistikYilSayisi = new Date().getFullYear() - LOJISTIK_BASLANGIC_YILI;
 
   return (
-    <section className="relative border-y border-cream-100/10 bg-anthracite-950 px-6 py-16 md:py-20">
+    <section className="relative border-y border-anthracite-900/10 bg-cream-50 px-6 py-16 md:py-20">
       <div className="mx-auto grid max-w-6xl grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
         <IstatistikKarti Icon={CalendarDays} target={KURULUS_YILI} label="Kuruluş Yılı" delay={0} />
         <IstatistikKarti Icon={TrendingUp} target={yilSayisi} suffix="+" label="Yıllık Sektör Tecrübesi" delay={0.1} />

@@ -69,21 +69,21 @@ function LokasyonKarti({ lokasyon, i }) {
       whileInView="visible"
       viewport={{ once: true, amount: 0.4 }}
       variants={fadeUp}
-      className="relative flex items-start gap-4 overflow-hidden rounded-2xl border border-cream-100/10 bg-cream-100/[0.03] p-5 backdrop-blur-md"
+      className="relative flex items-start gap-4 overflow-hidden rounded-2xl border border-anthracite-900/10 bg-anthracite-950/[0.035] p-5 backdrop-blur-md"
     >
-      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-wheat-500/10 text-wheat-400 ring-1 ring-wheat-500/25">
+      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-wheat-500/10 text-wheat-600 ring-1 ring-wheat-500/25">
         <MapPin size={18} aria-hidden="true" />
       </span>
       <div className="min-w-0">
-        <p className="text-sm font-semibold text-cream-50">{lokasyon.baslik}</p>
-        <p className="mt-0.5 text-xs font-medium uppercase tracking-wide text-wheat-400/80">
+        <p className="text-sm font-semibold text-anthracite-900">{lokasyon.baslik}</p>
+        <p className="mt-0.5 text-xs font-medium uppercase tracking-wide text-wheat-600/80">
           {lokasyon.aciklama}
         </p>
-        <p className="mt-2 text-sm leading-relaxed text-cream-400">{lokasyon.adres}</p>
+        <p className="mt-2 text-sm leading-relaxed text-cream-600">{lokasyon.adres}</p>
         {lokasyon.telefon && (
           <a
             href={`tel:${lokasyon.telefon.replace(/\s/g, "")}`}
-            className="mt-1.5 block text-sm font-medium text-cream-200 transition-colors hover:text-wheat-400"
+            className="mt-1.5 block text-sm font-medium text-anthracite-800 transition-colors hover:text-wheat-600"
           >
             {lokasyon.telefon}
           </a>
@@ -91,7 +91,7 @@ function LokasyonKarti({ lokasyon, i }) {
         {lokasyon.telefonGsm && (
           <a
             href={`tel:${lokasyon.telefonGsm.replace(/\s/g, "")}`}
-            className="mt-1 block text-sm font-medium text-cream-200 transition-colors hover:text-wheat-400"
+            className="mt-1 block text-sm font-medium text-anthracite-800 transition-colors hover:text-wheat-600"
           >
             {lokasyon.telefonGsm}
           </a>
@@ -99,13 +99,13 @@ function LokasyonKarti({ lokasyon, i }) {
         {lokasyon.eposta && (
           <a
             href={`mailto:${lokasyon.eposta}`}
-            className="mt-1 block text-sm font-medium text-cream-200 transition-colors hover:text-wheat-400"
+            className="mt-1 block text-sm font-medium text-anthracite-800 transition-colors hover:text-wheat-600"
           >
             {lokasyon.eposta}
           </a>
         )}
 
-        <div className="mt-3 overflow-hidden rounded-xl border border-cream-100/10">
+        <div className="mt-3 overflow-hidden rounded-xl border border-anthracite-900/10">
           <iframe
             src={lokasyon.haritaGomulu}
             title={`${lokasyon.baslik} konum haritası`}
@@ -120,7 +120,7 @@ function LokasyonKarti({ lokasyon, i }) {
           href={lokasyon.harita}
           target="_blank"
           rel="noreferrer"
-          className="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold text-cream-100 transition-colors hover:text-wheat-400"
+          className="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold text-anthracite-800 transition-colors hover:text-wheat-600"
         >
           Google Haritalar'da Aç
           <ExternalLink size={12} aria-hidden="true" />
@@ -132,7 +132,7 @@ function LokasyonKarti({ lokasyon, i }) {
 
 export default function Iletisim() {
   return (
-    <section id="iletisim" className="scroll-mt-20 border-t border-cream-100/10 bg-anthracite-950 px-6 py-20 md:py-28">
+    <section id="iletisim" className="scroll-mt-20 border-t border-anthracite-900/10 bg-cream-50 px-6 py-20 md:py-28">
       <div className="mx-auto grid max-w-6xl gap-14 lg:grid-cols-2 lg:items-center lg:gap-16">
         {/* Sol: iletişim bilgileri */}
         <motion.div
@@ -141,13 +141,13 @@ export default function Iletisim() {
           viewport={{ once: true, amount: 0.4 }}
           variants={fadeUp}
         >
-          <span className="text-sm font-semibold uppercase tracking-widest text-wheat-400">
+          <span className="text-sm font-semibold uppercase tracking-widest text-wheat-600">
             İletişim
           </span>
-          <h2 className="font-display mt-3 text-3xl font-bold tracking-tight text-cream-50 md:text-4xl">
+          <h2 className="font-display mt-3 text-3xl font-bold tracking-tight text-anthracite-900 md:text-4xl">
             Bizimle İletişime Geçin
           </h2>
-          <p className="mt-4 max-w-md text-base leading-relaxed text-cream-300/90">
+          <p className="mt-4 max-w-md text-base leading-relaxed text-anthracite-700/90">
             Sorularınız, iş birliği teklifleriniz veya sektörlerimizle ilgili
             her konuda size yardımcı olmaktan memnuniyet duyarız.
           </p>
@@ -164,16 +164,16 @@ export default function Iletisim() {
                 href={satir.href}
                 target={satir.external ? "_blank" : undefined}
                 rel={satir.external ? "noreferrer" : undefined}
-                className="flex items-center gap-4 rounded-2xl border border-cream-100/10 bg-cream-100/[0.03] p-4 backdrop-blur-md transition-colors duration-300 hover:border-cream-100/20 hover:bg-cream-100/[0.06]"
+                className="flex items-center gap-4 rounded-2xl border border-anthracite-900/10 bg-anthracite-950/[0.035] p-4 backdrop-blur-md transition-colors duration-300 hover:border-anthracite-900/20 hover:bg-anthracite-950/[0.06]"
               >
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-wheat-500/10 text-wheat-400 ring-1 ring-wheat-500/25">
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-wheat-500/10 text-wheat-600 ring-1 ring-wheat-500/25">
                   <satir.Icon size={18} aria-hidden="true" />
                 </span>
                 <div className="min-w-0">
-                  <p className="text-xs font-medium uppercase tracking-wide text-cream-400">
+                  <p className="text-xs font-medium uppercase tracking-wide text-cream-600">
                     {satir.etiket}
                   </p>
-                  <p className="truncate text-sm font-medium text-cream-50">{satir.deger}</p>
+                  <p className="truncate text-sm font-medium text-anthracite-900">{satir.deger}</p>
                 </div>
               </motion.a>
             ))}
@@ -182,7 +182,7 @@ export default function Iletisim() {
 
         {/* Sağ: lokasyonlarımız */}
         <div>
-          <span className="text-sm font-semibold uppercase tracking-widest text-wheat-400">
+          <span className="text-sm font-semibold uppercase tracking-widest text-wheat-600">
             Lokasyonlarımız
           </span>
           <div className="mt-4 flex flex-col gap-3">

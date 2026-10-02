@@ -208,7 +208,7 @@ export default function SektorlerBentoGrid() {
   return (
     <section
       id="sektorler"
-      className="relative scroll-mt-20 bg-gradient-to-br from-anthracite-950 via-anthracite-900 to-anthracite-800 px-6 py-20 md:py-28"
+      className="relative scroll-mt-20 bg-gradient-to-br from-cream-50 via-cream-100 to-cream-50 px-6 py-20 md:py-28"
     >
       {/* Arka plan dokusu — ileride Sivas'ın drone fotoğrafıyla değiştirilecek yer tutucu */}
       <div
@@ -216,12 +216,22 @@ export default function SektorlerBentoGrid() {
         className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(201,154,59,0.08),transparent_35%),radial-gradient(circle_at_80%_70%,rgba(168,82,47,0.06),transparent_40%)]"
       />
 
+      {/* Dikiş geçişi — bir üstteki Hero bölümü bilinçli olarak koyu (anthracite-950)
+          bırakıldı, bu bölüm ise açık zemine geçiyor; ikisi art arda geldiğinde
+          sınırda sert bir kesme çizgisi oluşuyordu. Bu kısa (yükseklik h-24/h-32)
+          "koyudan şeffafa" degrade, Hero'nun koyu rengiyle aynı tondan (anthracite-950)
+          başlayıp bu bölümün kendi açık zeminine yumuşakça eriyerek dikişi gizliyor. */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-anthracite-950 to-transparent md:h-32"
+      />
+
       <div className="relative mx-auto max-w-6xl">
         <div className="mb-12 max-w-2xl md:mb-16">
-          <span className="text-sm font-semibold uppercase tracking-widest text-wheat-400">
+          <span className="text-sm font-semibold uppercase tracking-widest text-wheat-600">
             Faaliyet Alanlarımız
           </span>
-          <h2 className="font-display mt-3 text-3xl font-bold tracking-tight text-cream-50 md:text-4xl">
+          <h2 className="font-display mt-3 text-3xl font-bold tracking-tight text-anthracite-900 md:text-4xl">
             1998'den bugüne, 5 sektörde Sivas'ın yükselen değeri
           </h2>
         </div>

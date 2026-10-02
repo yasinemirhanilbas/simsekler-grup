@@ -45,7 +45,7 @@ export const metadata = {
 };
 
 export const viewport = {
-  themeColor: "#1c1915",
+  themeColor: "#f8f4ec",
 };
 
 /**
@@ -139,7 +139,7 @@ const organizationJsonLd = {
 export default function RootLayout({ children }) {
   return (
     <html lang="tr" className={`${inter.variable} ${spaceGrotesk.variable}`}>
-      <body className="bg-anthracite-950 font-sans antialiased">
+      <body className="bg-cream-50 font-sans antialiased">
         <script
           type="application/ld+json"
           // eslint-disable-next-line react/no-danger

@@ -106,7 +106,9 @@ const fadeUp = {
 function SayfaBasligi() {
   return (
     <section className="relative overflow-hidden bg-anthracite-950 px-6 pb-16 pt-36 md:pb-20 md:pt-40">
-      {/* Arka plan fotoğrafı — Sivas meydanı (gerçek kurumsal siteden, hero ile aynı kaynak farklı kadraj) */}
+      {/* Arka plan fotoğrafı — Sivas meydanı (gerçek kurumsal siteden, hero ile aynı kaynak farklı kadraj).
+          NOT: Bu üst banner, anasayfadaki Hero ile aynı sebeple (büyük fotoğraf + okunabilirlik) bilinçli
+          olarak koyu bırakıldı — sayfanın geri kalanı açık temaya geçti (bkz. proje notları, "karma" tema). */}
       <Image
         src="/images/kurumsal/tesis.jpg"
         alt=""
@@ -149,13 +151,20 @@ function SayfaBasligi() {
 
 function Yolculugumuz() {
   return (
-    <section className="bg-anthracite-950 px-6 py-20 md:py-28">
-      <div className="mx-auto max-w-4xl">
+    <section className="relative bg-cream-50 px-6 py-20 md:py-28">
+      {/* Dikiş geçişi — üstteki SayfaBasligi bilinçli olarak koyu kaldı, bu
+          bölüm açık zemine geçiyor; sınırdaki sert kesmeyi gizlemek için
+          Hero → Sektörler geçişiyle birebir aynı yöntem (bkz. SektorlerBentoGrid.jsx). */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-anthracite-950 to-transparent md:h-32"
+      />
+      <div className="relative mx-auto max-w-4xl">
         <div className="mb-14 text-center">
-          <span className="text-sm font-semibold uppercase tracking-widest text-wheat-400">
+          <span className="text-sm font-semibold uppercase tracking-widest text-wheat-600">
             Yolculuğumuz
           </span>
-          <h2 className="font-display mt-3 text-3xl font-bold tracking-tight text-cream-50 md:text-4xl">
+          <h2 className="font-display mt-3 text-3xl font-bold tracking-tight text-anthracite-900 md:text-4xl">
             1974'ten Bugüne
           </h2>
         </div>
@@ -164,7 +173,7 @@ function Yolculugumuz() {
           {/* Dikey zaman çizgisi */}
           <div
             aria-hidden="true"
-            className="absolute bottom-0 left-[15px] top-0 w-px bg-gradient-to-b from-wheat-500/60 via-cream-100/15 to-cream-100/5 sm:left-1/2 sm:-translate-x-1/2"
+            className="absolute bottom-0 left-[15px] top-0 w-px bg-gradient-to-b from-wheat-500/60 via-anthracite-900/15 to-anthracite-900/5 sm:left-1/2 sm:-translate-x-1/2"
           />
           <ol className="flex flex-col gap-10">
             {MILESTONES.map((m, i) => (
@@ -179,13 +188,13 @@ function Yolculugumuz() {
                   i % 2 === 1 ? "sm:flex-row-reverse sm:text-right" : ""
                 }`}
               >
-                <span className="absolute left-0 top-1 h-8 w-8 rounded-full border-4 border-anthracite-950 bg-wheat-500 sm:left-1/2 sm:-translate-x-1/2" />
+                <span className="absolute left-0 top-1 h-8 w-8 rounded-full border-4 border-cream-50 bg-wheat-500 sm:left-1/2 sm:-translate-x-1/2" />
                 <div className={`w-full pl-12 sm:w-1/2 sm:pl-0 ${i % 2 === 1 ? "sm:pl-10" : "sm:pr-10"}`}>
-                  <span className="text-xs font-bold uppercase tracking-wider text-wheat-400">
+                  <span className="text-xs font-bold uppercase tracking-wider text-wheat-600">
                     {m.yil}
                   </span>
-                  <h3 className="mt-1 text-lg font-semibold text-cream-50">{m.baslik}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-cream-400">{m.aciklama}</p>
+                  <h3 className="mt-1 text-lg font-semibold text-anthracite-900">{m.baslik}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-cream-600">{m.aciklama}</p>
                 </div>
                 <div className="hidden w-1/2 sm:block" aria-hidden="true" />
               </motion.li>
@@ -214,7 +223,7 @@ function MisyonVizyon() {
   ];
 
   return (
-    <section className="border-y border-cream-100/10 bg-anthracite-950 px-6 py-20 md:py-28">
+    <section className="border-y border-anthracite-900/10 bg-cream-50 px-6 py-20 md:py-28">
       <div className="mx-auto grid max-w-5xl gap-6 sm:grid-cols-2">
         {kartlar.map((k, i) => (
           <motion.div
@@ -224,13 +233,13 @@ function MisyonVizyon() {
             whileInView="visible"
             viewport={{ once: true, amount: 0.4 }}
             variants={fadeUp}
-            className="rounded-2xl border border-cream-100/10 bg-cream-100/[0.03] p-8 backdrop-blur-md"
+            className="rounded-2xl border border-anthracite-900/10 bg-anthracite-950/[0.035] p-8 backdrop-blur-md"
           >
-            <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-wheat-500/10 text-wheat-400 ring-1 ring-wheat-500/25">
+            <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-wheat-500/10 text-wheat-600 ring-1 ring-wheat-500/25">
               <k.Icon size={22} aria-hidden="true" />
             </span>
-            <h3 className="mt-5 text-xl font-semibold text-cream-50">{k.baslik}</h3>
-            <p className="mt-3 text-sm leading-relaxed text-cream-400">{k.aciklama}</p>
+            <h3 className="mt-5 text-xl font-semibold text-anthracite-900">{k.baslik}</h3>
+            <p className="mt-3 text-sm leading-relaxed text-cream-600">{k.aciklama}</p>
           </motion.div>
         ))}
       </div>
@@ -240,13 +249,13 @@ function MisyonVizyon() {
 
 function DegerlerimizTam() {
   return (
-    <section className="bg-anthracite-950 px-6 py-20 md:py-28">
+    <section className="bg-cream-50 px-6 py-20 md:py-28">
       <div className="mx-auto max-w-5xl">
         <div className="mb-14 max-w-xl">
-          <span className="text-sm font-semibold uppercase tracking-widest text-wheat-400">
+          <span className="text-sm font-semibold uppercase tracking-widest text-wheat-600">
             Değerlerimiz
           </span>
-          <h2 className="font-display mt-3 text-3xl font-bold tracking-tight text-cream-50 md:text-4xl">
+          <h2 className="font-display mt-3 text-3xl font-bold tracking-tight text-anthracite-900 md:text-4xl">
             Bizi Biz Yapan İlkeler
           </h2>
         </div>
@@ -260,13 +269,13 @@ function DegerlerimizTam() {
               whileInView="visible"
               viewport={{ once: true, amount: 0.4 }}
               variants={fadeUp}
-              className="rounded-2xl border border-cream-100/10 bg-cream-100/[0.03] p-6 backdrop-blur-md transition-colors duration-300 hover:border-cream-100/20 hover:bg-cream-100/[0.06]"
+              className="rounded-2xl border border-anthracite-900/10 bg-anthracite-950/[0.035] p-6 backdrop-blur-md transition-colors duration-300 hover:border-anthracite-900/20 hover:bg-anthracite-950/[0.06]"
             >
-              <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-wheat-500/10 text-wheat-400 ring-1 ring-wheat-500/25">
+              <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-wheat-500/10 text-wheat-600 ring-1 ring-wheat-500/25">
                 <d.Icon size={18} aria-hidden="true" />
               </span>
-              <h3 className="mt-4 text-base font-semibold text-cream-50">{d.baslik}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-cream-400">{d.aciklama}</p>
+              <h3 className="mt-4 text-base font-semibold text-anthracite-900">{d.baslik}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-cream-600">{d.aciklama}</p>
             </motion.div>
           ))}
         </div>

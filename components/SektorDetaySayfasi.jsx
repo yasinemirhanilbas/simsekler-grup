@@ -38,10 +38,10 @@ const IKONLAR = { Wheat, Truck, Forklift, Fuel, Warehouse };
 
 const ACCENT_CLASSES = {
   wheat: {
-    badge: "bg-wheat-500/15 text-wheat-400 ring-1 ring-wheat-500/30",
-    iconWrap: "bg-wheat-500/10 text-wheat-400 ring-1 ring-wheat-500/25",
+    badge: "bg-wheat-500/15 text-wheat-600 ring-1 ring-wheat-500/30",
+    iconWrap: "bg-wheat-500/10 text-wheat-600 ring-1 ring-wheat-500/25",
     glow: "bg-wheat-500/8",
-    link: "text-wheat-400 hover:text-wheat-300",
+    link: "text-wheat-600 hover:text-wheat-300",
   },
   terracotta: {
     badge: "bg-terracotta-500/15 text-terracotta-400 ring-1 ring-terracotta-500/30",
@@ -74,7 +74,7 @@ export default function SektorDetaySayfasi({ slug }) {
       <>
         <Header />
         <main className="flex min-h-[60vh] items-center justify-center px-6 pt-24 text-center">
-          <p className="text-cream-400">Sektör bulunamadı.</p>
+          <p className="text-cream-600">Sektör bulunamadı.</p>
         </main>
         <Footer />
       </>
@@ -90,7 +90,9 @@ export default function SektorDetaySayfasi({ slug }) {
     <>
       <Header />
       <main id="ana-icerik">
-        {/* Sayfa başlığı */}
+        {/* Sayfa başlığı — anasayfadaki Hero ve Kurumsal sayfasındaki SayfaBasligi ile aynı
+            sebeple (büyük fotoğraf + okunabilirlik) bilinçli olarak koyu bırakıldı; sayfanın
+            geri kalanı açık temaya geçti (bkz. proje notları, "karma" tema). */}
         <section className="relative overflow-hidden bg-anthracite-950 px-6 pb-16 pt-36 md:pb-20 md:pt-40">
           <Image
             src={sektorGorselYolu(slug)}
@@ -235,8 +237,15 @@ export default function SektorDetaySayfasi({ slug }) {
         </section>
 
         {/* Özellikler */}
-        <section className="bg-anthracite-950 px-6 py-16 md:py-20">
-          <div className="mx-auto max-w-3xl">
+        <section className="relative bg-cream-50 px-6 py-16 md:py-20">
+          {/* Dikiş geçişi — üstteki sayfa başlığı bilinçli olarak koyu kaldı, bu
+              bölüm açık zemine geçiyor; sınırdaki sert kesmeyi gizlemek için
+              Hero → Sektörler geçişiyle birebir aynı yöntem (bkz. SektorlerBentoGrid.jsx). */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-anthracite-950 to-transparent md:h-32"
+          />
+          <div className="relative mx-auto max-w-3xl">
             <div className="grid gap-4 sm:grid-cols-2">
               {ozellikler.map((ozellik, i) => (
                 <motion.div
@@ -246,12 +255,12 @@ export default function SektorDetaySayfasi({ slug }) {
                   whileInView="visible"
                   viewport={{ once: true, amount: 0.4 }}
                   variants={fadeUp}
-                  className="flex items-start gap-3 rounded-2xl border border-cream-100/10 bg-cream-100/[0.03] p-5 backdrop-blur-md"
+                  className="flex items-start gap-3 rounded-2xl border border-anthracite-900/10 bg-anthracite-950/[0.035] p-5 backdrop-blur-md"
                 >
                   <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-lg ${a.iconWrap}`}>
                     <CircleCheck size={16} aria-hidden="true" />
                   </span>
-                  <p className="pt-1.5 text-sm font-medium text-cream-100">{ozellik}</p>
+                  <p className="pt-1.5 text-sm font-medium text-anthracite-800">{ozellik}</p>
                 </motion.div>
               ))}
             </div>
@@ -260,13 +269,13 @@ export default function SektorDetaySayfasi({ slug }) {
 
         {/* Destekler — sadece "destekler" verisi olan sektörlerde (şu an yalnızca Balkır) gösterilir */}
         {destekler && destekler.length > 0 && (
-          <section className="border-t border-cream-100/10 bg-anthracite-950 px-6 py-16 md:py-20">
+          <section className="border-t border-anthracite-900/10 bg-cream-50 px-6 py-16 md:py-20">
             <div className="mx-auto max-w-5xl">
               <div className="mb-10 text-center">
-                <span className="text-sm font-semibold uppercase tracking-widest text-wheat-400">
+                <span className="text-sm font-semibold uppercase tracking-widest text-wheat-600">
                   Destekler
                 </span>
-                <h2 className="font-display mt-3 text-2xl font-bold tracking-tight text-cream-50 md:text-3xl">
+                <h2 className="font-display mt-3 text-2xl font-bold tracking-tight text-anthracite-900 md:text-3xl">
                   Üreticilerimize Sağladığımız Destekler
                 </h2>
               </div>
@@ -280,14 +289,14 @@ export default function SektorDetaySayfasi({ slug }) {
                     whileInView="visible"
                     viewport={{ once: true, amount: 0.4 }}
                     variants={fadeUp}
-                    className="flex items-start gap-3 rounded-2xl border border-cream-100/10 bg-cream-100/[0.03] p-5 backdrop-blur-md"
+                    className="flex items-start gap-3 rounded-2xl border border-anthracite-900/10 bg-anthracite-950/[0.035] p-5 backdrop-blur-md"
                   >
                     <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-lg ${a.iconWrap}`}>
                       <HandCoins size={16} aria-hidden="true" />
                     </span>
                     <div>
-                      <h3 className="text-sm font-semibold text-cream-50">{destek.baslik}</h3>
-                      <p className="mt-1 text-sm leading-relaxed text-cream-400">{destek.aciklama}</p>
+                      <h3 className="text-sm font-semibold text-anthracite-900">{destek.baslik}</h3>
+                      <p className="mt-1 text-sm leading-relaxed text-cream-600">{destek.aciklama}</p>
                     </div>
                   </motion.div>
                 ))}
@@ -298,13 +307,13 @@ export default function SektorDetaySayfasi({ slug }) {
 
         {/* Süreç — sadece "surec" verisi olan sektörlerde (şu an yalnızca Balkır) gösterilir */}
         {surec && surec.length > 0 && (
-          <section className="border-t border-cream-100/10 bg-anthracite-950 px-6 py-16 md:py-20">
+          <section className="border-t border-anthracite-900/10 bg-cream-50 px-6 py-16 md:py-20">
             <div className="mx-auto max-w-3xl">
               <div className="mb-10 text-center">
-                <span className="text-sm font-semibold uppercase tracking-widest text-wheat-400">
+                <span className="text-sm font-semibold uppercase tracking-widest text-wheat-600">
                   Nasıl Çalışır?
                 </span>
-                <h2 className="font-display mt-3 text-2xl font-bold tracking-tight text-cream-50 md:text-3xl">
+                <h2 className="font-display mt-3 text-2xl font-bold tracking-tight text-anthracite-900 md:text-3xl">
                   Depolama Süreci
                 </h2>
               </div>
@@ -318,14 +327,14 @@ export default function SektorDetaySayfasi({ slug }) {
                     whileInView="visible"
                     viewport={{ once: true, amount: 0.4 }}
                     variants={fadeUp}
-                    className="flex items-start gap-4 rounded-2xl border border-cream-100/10 bg-cream-100/[0.03] p-5 backdrop-blur-md"
+                    className="flex items-start gap-4 rounded-2xl border border-anthracite-900/10 bg-anthracite-950/[0.035] p-5 backdrop-blur-md"
                   >
                     <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm font-bold ${a.iconWrap}`}>
                       {i + 1}
                     </span>
                     <div>
-                      <h3 className="text-sm font-semibold text-cream-50">{adim.baslik}</h3>
-                      <p className="mt-1 text-sm leading-relaxed text-cream-400">{adim.aciklama}</p>
+                      <h3 className="text-sm font-semibold text-anthracite-900">{adim.baslik}</h3>
+                      <p className="mt-1 text-sm leading-relaxed text-cream-600">{adim.aciklama}</p>
                     </div>
                   </motion.div>
                 ))}
@@ -336,13 +345,13 @@ export default function SektorDetaySayfasi({ slug }) {
 
         {/* Galeri — sadece "galeri" verisi olan sektörlerde (şu an yalnızca Balkır) gösterilir */}
         {galeri && galeri.length > 0 && (
-          <section className="border-t border-cream-100/10 bg-anthracite-950 px-6 py-16 md:py-20">
+          <section className="border-t border-anthracite-900/10 bg-cream-50 px-6 py-16 md:py-20">
             <div className="mx-auto max-w-5xl">
               <div className="mb-10 text-center">
-                <span className="text-sm font-semibold uppercase tracking-widest text-wheat-400">
+                <span className="text-sm font-semibold uppercase tracking-widest text-wheat-600">
                   Tesisten Görüntüler
                 </span>
-                <h2 className="font-display mt-3 text-2xl font-bold tracking-tight text-cream-50 md:text-3xl">
+                <h2 className="font-display mt-3 text-2xl font-bold tracking-tight text-anthracite-900 md:text-3xl">
                   {altMarka} Tesisi
                 </h2>
               </div>
@@ -356,7 +365,7 @@ export default function SektorDetaySayfasi({ slug }) {
                     whileInView="visible"
                     viewport={{ once: true, amount: 0.3 }}
                     variants={fadeUp}
-                    className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-cream-100/10 bg-cream-100/[0.03]"
+                    className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-anthracite-900/10 bg-anthracite-950/[0.035]"
                   >
                     <Image
                       src={foto.gorsel}
@@ -374,14 +383,14 @@ export default function SektorDetaySayfasi({ slug }) {
 
         {/* Dış kaynak yönlendirmesi — sadece "disKaynak" verisi olan sektörlerde (şu an yalnızca Balkır) gösterilir */}
         {disKaynak && (
-          <section className="bg-anthracite-950 px-6 pb-16 md:pb-20">
+          <section className="bg-cream-50 px-6 pb-16 md:pb-20">
             <div className="mx-auto max-w-3xl">
-              <div className="flex flex-col items-start gap-4 rounded-2xl border border-cream-100/10 bg-cream-100/[0.03] p-6 backdrop-blur-md sm:flex-row sm:items-center sm:justify-between">
+              <div className="flex flex-col items-start gap-4 rounded-2xl border border-anthracite-900/10 bg-anthracite-950/[0.035] p-6 backdrop-blur-md sm:flex-row sm:items-center sm:justify-between">
                 <div className="flex items-start gap-3">
                   <span className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ${a.iconWrap}`}>
                     <Globe size={18} aria-hidden="true" />
                   </span>
-                  <p className="text-sm leading-relaxed text-cream-300">{disKaynak.not}</p>
+                  <p className="text-sm leading-relaxed text-anthracite-700">{disKaynak.not}</p>
                 </div>
                 <a
                   href={disKaynak.url}
@@ -402,13 +411,13 @@ export default function SektorDetaySayfasi({ slug }) {
 
         {/* Projelerimiz — sadece "projeler" verisi olan sektörlerde (şu an yalnızca NEXUS) gösterilir */}
         {projeler && projeler.length > 0 && (
-          <section className="border-t border-cream-100/10 bg-anthracite-950 px-6 py-16 md:py-20">
+          <section className="border-t border-anthracite-900/10 bg-cream-50 px-6 py-16 md:py-20">
             <div className="mx-auto max-w-5xl">
               <div className="mb-10 text-center">
-                <span className="text-sm font-semibold uppercase tracking-widest text-wheat-400">
+                <span className="text-sm font-semibold uppercase tracking-widest text-wheat-600">
                   Projelerimiz
                 </span>
-                <h2 className="font-display mt-3 text-2xl font-bold tracking-tight text-cream-50 md:text-3xl">
+                <h2 className="font-display mt-3 text-2xl font-bold tracking-tight text-anthracite-900 md:text-3xl">
                   Sivas'ta Yükselen {projeler.length} Proje
                 </h2>
               </div>
@@ -422,21 +431,21 @@ export default function SektorDetaySayfasi({ slug }) {
                     whileInView="visible"
                     viewport={{ once: true, amount: 0.3 }}
                     variants={fadeUp}
-                    className="rounded-2xl border border-cream-100/10 bg-cream-100/[0.03] p-6 backdrop-blur-md"
+                    className="rounded-2xl border border-anthracite-900/10 bg-anthracite-950/[0.035] p-6 backdrop-blur-md"
                   >
                     <div className="flex items-start gap-3">
                       <span className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ${a.iconWrap}`}>
                         <Building2 size={18} aria-hidden="true" />
                       </span>
                       <div className="min-w-0">
-                        <h3 className="text-base font-semibold text-cream-50">{proje.ad}</h3>
+                        <h3 className="text-base font-semibold text-anthracite-900">{proje.ad}</h3>
                         <p className="text-xs font-medium uppercase tracking-wide text-terracotta-400/80">
                           {proje.konum}
                         </p>
                       </div>
                     </div>
-                    <p className="mt-4 text-sm leading-relaxed text-cream-400">{proje.aciklama}</p>
-                    <p className="mt-4 text-xs font-medium text-cream-300">{proje.detay}</p>
+                    <p className="mt-4 text-sm leading-relaxed text-cream-600">{proje.aciklama}</p>
+                    <p className="mt-4 text-xs font-medium text-cream-600">{proje.detay}</p>
                   </motion.div>
                 ))}
               </div>
@@ -445,11 +454,11 @@ export default function SektorDetaySayfasi({ slug }) {
         )}
 
         {/* CTA */}
-        <section className="border-y border-cream-100/10 bg-anthracite-950 px-6 py-16 text-center md:py-20">
-          <h2 className="font-display text-2xl font-bold tracking-tight text-cream-50 md:text-3xl">
+        <section className="border-y border-anthracite-900/10 bg-cream-50 px-6 py-16 text-center md:py-20">
+          <h2 className="font-display text-2xl font-bold tracking-tight text-anthracite-900 md:text-3xl">
             {altMarka} Hakkında Sorularınız mı Var?
           </h2>
-          <p className="mx-auto mt-3 max-w-md text-sm text-cream-400">
+          <p className="mx-auto mt-3 max-w-md text-sm text-cream-600">
             Bu sektörle ilgili merak ettiğiniz her konuda size yardımcı olmaktan memnuniyet duyarız.
           </p>
           <Link
@@ -466,9 +475,9 @@ export default function SektorDetaySayfasi({ slug }) {
         </section>
 
         {/* Diğer sektörler */}
-        <section className="bg-anthracite-950 px-6 py-16 md:py-20">
+        <section className="bg-cream-50 px-6 py-16 md:py-20">
           <div className="mx-auto max-w-4xl">
-            <span className="text-xs font-semibold uppercase tracking-widest text-wheat-400">
+            <span className="text-xs font-semibold uppercase tracking-widest text-wheat-600">
               Diğer Sektörlerimiz
             </span>
             <div className="mt-5 flex flex-wrap gap-2">
@@ -476,7 +485,7 @@ export default function SektorDetaySayfasi({ slug }) {
                 <Link
                   key={s.id}
                   href={`/sektorler/${s.id}`}
-                  className="rounded-full border border-cream-100/10 bg-cream-100/[0.03] px-4 py-2 text-sm font-medium text-cream-300 transition-colors duration-300 hover:border-wheat-500/40 hover:text-wheat-400"
+                  className="rounded-full border border-anthracite-900/10 bg-anthracite-950/[0.035] px-4 py-2 text-sm font-medium text-anthracite-700 transition-colors duration-300 hover:border-wheat-500/40 hover:text-wheat-600"
                 >
                   {s.altMarka}
                 </Link>
