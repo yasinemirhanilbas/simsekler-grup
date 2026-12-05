@@ -361,6 +361,7 @@ export const SEKTORLER_DETAY = {
     logo: { src: "/images/logo/simsekler-grup-logo.png", alt: "Şimşekler Grup logosu", genislik: 1760, yukseklik: 864 },
     aciklama:
       "Sigortacılık alanındaki hizmetlerimize dair detaylı içerik hazırlanıyor — yakında burada yer alacak.",
+    adres: "Yeşilyurt, Erzurum Erzincan Çevre Yolu Cd, 58060 Uzuntepe/Sivas Merkez/Sivas",
     ozellikler: [
       "İçerik, şirket onayının ardından eklenecek",
     ],

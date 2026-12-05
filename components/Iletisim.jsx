@@ -27,8 +27,8 @@ const EPOSTA = "sivasun58@hotmail.com";
 
 const LOKASYONLAR = [
   {
-    baslik: "Şimşekler Grup Merkez Ofis, Lojistik ve Akaryakıt",
-    aciklama: "Şimşekler Lojistik · Şimşekler Akaryakıt",
+    baslik: "Şimşekler Grup Merkez Ofis, Lojistik, Akaryakıt ve Sigortacılık",
+    aciklama: "Şimşekler Lojistik · Şimşekler Akaryakıt · Şimşekler Sigortacılık",
     adres: "Yeşilyurt, Erzurum Erzincan Çevre Yolu Cd, 58060 Uzuntepe/Sivas Merkez/Sivas",
   },
   {
