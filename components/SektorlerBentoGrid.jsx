@@ -37,7 +37,6 @@ const SEKTORLER = [
       "2007'den bu yana modern değirmen teknolojisiyle Sivas'ın en köklü un fabrikalarından biriyiz; Sivas başta olmak üzere Kayseri, Malatya, Adana, Niğde gibi yakın illerimize ve bölge illerine sevkiyatlarımız sürüyor.",
     Icon: Wheat,
     accent: "wheat",
-    featured: true,
   },
   {
     id: "lojistik",
@@ -145,7 +144,7 @@ function SektorKarti({ sektor }) {
         alt=""
         aria-hidden="true"
         fill
-        sizes={featured ? "(min-width: 768px) 50vw, 100vw" : "(min-width: 768px) 25vw, 50vw"}
+        sizes={featured ? "(min-width: 768px) 50vw, 100vw" : "(min-width: 768px) 33vw, 50vw"}
         className="object-cover object-center transition-transform duration-500 ease-out group-hover:scale-105"
       />
 
@@ -252,7 +251,7 @@ export default function SektorlerBentoGrid() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, amount: 0.2 }}
-          className="grid grid-cols-1 gap-5 sm:grid-cols-2 md:grid-cols-4 md:auto-rows-[minmax(220px,auto)]"
+          className="grid grid-cols-1 gap-5 sm:grid-cols-2 md:grid-cols-3 md:auto-rows-[minmax(260px,auto)]"
         >
           {SEKTORLER.map((sektor) => (
             <SektorKarti key={sektor.id} sektor={sektor} />
