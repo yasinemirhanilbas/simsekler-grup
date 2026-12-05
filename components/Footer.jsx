@@ -20,6 +20,7 @@ const ALT_MARKALAR = [
   { ad: "NEXUS Sivas", href: "/sektorler/insaat" },
   { ad: "Şimşekler Akaryakıt", href: "/sektorler/aytemiz" },
   { ad: "Balkır Tarım Ürünleri", href: "/sektorler/balkir" },
+  { ad: "Şimşekler Sigortacılık", href: "/sektorler/sigortacilik" },
 ];
 
 const HIZLI_LINKLER = [
@@ -58,8 +59,9 @@ export default function Footer() {
               />
             </Link>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-cream-600">
-              1998'den bu yana Sivas'ta; buğday unu, lojistik, inşaat,
-              akaryakıt ve depoculuk sektörlerinde üretiyoruz.
+              2006'dan bu yana Sivas'ta; buğday unu, lojistik, inşaat,
+              akaryakıt, lisanslı depoculuk ve sigortacılık sektörlerinde
+              üretiyoruz.
             </p>
 
             <div className="mt-6 flex items-center gap-3">

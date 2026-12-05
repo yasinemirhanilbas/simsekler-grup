@@ -69,7 +69,7 @@ export default function Hero() {
           variants={fadeUp}
           className="inline-flex items-center gap-2 rounded-full border border-wheat-500/30 bg-wheat-500/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-wheat-400"
         >
-          1998'den Beri Sivas'ta
+          2006'dan Beri Sivas'ta
         </motion.span>
 
         <motion.h1
@@ -89,9 +89,10 @@ export default function Hero() {
           variants={fadeUp}
           className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-cream-300/90 sm:text-lg"
         >
-          Buğday unundan lojistiğe, inşaattan akaryakıt ve depoculuğa uzanan
-          beş sektörde büyüyen köklü bir Sivas markası olarak üretmeye ve
-          bölgemize değer katmaya devam ediyoruz.
+          Buğday unundan lojistiğe, inşaattan akaryakıt, lisanslı
+          depoculuğa ve sigortacılığa uzanan altı sektörde büyüyen köklü bir
+          Sivas markası olarak üretmeye ve bölgemize değer katmaya devam
+          ediyoruz.
         </motion.p>
 
         <motion.div

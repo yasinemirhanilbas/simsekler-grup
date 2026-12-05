@@ -4,7 +4,7 @@ import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { Wheat, Truck, Forklift, Fuel, Warehouse, ArrowUpRight } from "lucide-react";
+import { Wheat, Truck, Forklift, Fuel, Warehouse, ShieldCheck, ArrowUpRight } from "lucide-react";
 
 /**
  * Şimşekler Grup — Ana Sayfa "Bento-Grid" Sektörler Vitrini
@@ -32,9 +32,9 @@ const SEKTORLER = [
   {
     id: "sivas-un",
     altMarka: "Sivas Un",
-    sektorAdi: "Buğday Unu Sanayii",
+    sektorAdi: "Un Fabrikası",
     aciklama:
-      "2007'de 10 ton/günle başladığımız üretimde bugün 200 ton/gün kapasiteye ulaştık; modern değirmen teknolojisiyle Sivas'ın en köklü un fabrikalarından biriyiz.",
+      "2007'den bu yana modern değirmen teknolojisiyle Sivas'ın en köklü un fabrikalarından biriyiz; Sivas başta olmak üzere Kayseri, Malatya, Adana, Niğde gibi yakın illerimize ve bölge illerine sevkiyatlarımız sürüyor.",
     Icon: Wheat,
     accent: "wheat",
     featured: true,
@@ -74,6 +74,17 @@ const SEKTORLER = [
       "Balkır Lidaş iş birliğiyle 2020'den bu yana ekmeklik buğday, makarnalık buğday ve arpanın güvenli depolanmasında lisanslı depoculuk hizmeti veriyoruz.",
     Icon: Warehouse,
     accent: "harvest",
+  },
+  {
+    // TODO: Taslak sektör — şirketten gerçek açıklama metni, fotoğraf ve
+    // marka adı onayı bekleniyor. Şimdilik yer tutucu içerikle eklendi.
+    id: "sigortacilik",
+    altMarka: "Şimşekler Sigortacılık",
+    sektorAdi: "Sigortacılık",
+    aciklama:
+      "Sigortacılık alanındaki hizmetlerimize dair detaylı içerik hazırlanıyor — yakında burada yer alacak.",
+    Icon: ShieldCheck,
+    accent: "wheat",
   },
 ];
 
@@ -232,7 +243,7 @@ export default function SektorlerBentoGrid() {
             Faaliyet Alanlarımız
           </span>
           <h2 className="font-display mt-3 text-3xl font-bold tracking-tight text-anthracite-900 md:text-4xl">
-            1998'den bugüne, 5 sektörde Sivas'ın yükselen değeri
+            2006'dan bugüne, 6 sektörde Sivas'ın yükselen değeri
           </h2>
         </div>
 

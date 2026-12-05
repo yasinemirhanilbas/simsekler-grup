@@ -10,7 +10,7 @@ import { Menu, X, ChevronDown, Phone } from "lucide-react";
  *
  * Tasarım referansı: yolharitasısimseklergrup.md, Bölüm 6 (Sayfa Mimarisi), madde 1
  * - Sticky, koyu lacivert bar
- * - "Sektörler" için açılır menü (5 sektör, gerçek alt marka isimleriyle)
+ * - "Sektörler" için açılır menü (6 sektör, gerçek alt marka isimleriyle)
  * - Mobilde hamburger menü
  * - Hero üzerindeyken şeffaf, aşağı kaydırınca koyu + blur zemine geçer
  *
@@ -44,11 +44,12 @@ import { Menu, X, ChevronDown, Phone } from "lucide-react";
  */
 
 const SEKTOR_LINKLERI = [
-  { id: "sivas-un", ad: "Sivas Un", aciklama: "Buğday Unu Sanayii" },
+  { id: "sivas-un", ad: "Sivas Un", aciklama: "Un Fabrikası" },
   { id: "lojistik", ad: "Şimşekler Lojistik", aciklama: "Lojistik" },
   { id: "insaat", ad: "NEXUS Sivas", aciklama: "İnşaat" },
   { id: "aytemiz", ad: "Şimşekler Akaryakıt", aciklama: "Akaryakıt" },
   { id: "balkir", ad: "Balkır Tarım Ürünleri", aciklama: "Lisanslı Depoculuk" },
+  { id: "sigortacilik", ad: "Şimşekler Sigortacılık", aciklama: "Sigortacılık" },
 ];
 
 const NAV_LINKLERI = [

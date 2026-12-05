@@ -29,19 +29,14 @@ import Footer from "./Footer";
 
 const MILESTONES = [
   {
-    yil: "1974",
-    baslik: "Lojistikte İlk Adım",
-    aciklama: "Şimşekler Grup resmen kurulmadan önce, lojistik hizmetimiz bu yıl başladı; ailemizin Sivas'taki en köklü işi budur.",
-  },
-  {
-    yil: "1998",
+    yil: "2006",
     baslik: "Şimşekler Grup'un Kuruluşu",
     aciklama: "Şimşekler Grup, bu yıl Sivas'ta resmen kuruldu.",
   },
   {
     yil: "2007",
     baslik: "Sivas Un Faaliyete Geçti",
-    aciklama: "Fabrikamız 10 ton/günlük kapasiteyle üretime başladı; bugün 200 ton/günlük kapasiteye ulaştı.",
+    aciklama: "Fabrikamız bu yıl üretime başladı; modern değirmen teknolojisiyle büyümeye devam ediyor.",
   },
   {
     yil: "2013",
@@ -60,8 +55,8 @@ const MILESTONES = [
   },
   {
     yil: "Bugün",
-    baslik: "5 Sektör, Tek Aile",
-    aciklama: "Sivas Un, Şimşekler Lojistik, NEXUS Sivas, Şimşekler Akaryakıt ve Balkır Tarım Ürünleri çatımız altında üretmeye devam ediyoruz.",
+    baslik: "6 Sektör, Tek Aile",
+    aciklama: "Sivas Un, Şimşekler Lojistik, NEXUS Sivas, Şimşekler Akaryakıt, Balkır Tarım Ürünleri ve Şimşekler Sigortacılık çatımız altında üretmeye devam ediyoruz.",
   },
 ];
 
@@ -80,17 +75,17 @@ const DEGERLER = [
   {
     Icon: ShieldCheck,
     baslik: "Güvenilirlik",
-    aciklama: "Ailemizin ilk işi 1974'te başladı, Şimşekler Grup 1998'de resmen kuruldu; bugün NEXUS Sivas'la birlikte 5 sektörde büyümeye devam ediyoruz. Yarım asrı aşan bu süreklilik, güvenilirliğimizin en somut kanıtı.",
+    aciklama: "Şimşekler Grup 2006'da resmen kuruldu; bugün NEXUS Sivas ve Şimşekler Sigortacılık'la birlikte 6 sektörde büyümeye devam ediyoruz. Bu süreklilik, güvenilirliğimizin en somut kanıtı.",
   },
   {
     Icon: Award,
     baslik: "Kalite",
-    aciklama: "Sivas Un fabrikamız 10 ton/günlük üretimle başladığı yolculukta bugün 200 ton/günlük kapasiteye ulaştı; bu büyüme, sıkı kalite kontrol süreçlerimizin ve modern değirmen teknolojimizin somut sonucu.",
+    aciklama: "Sivas Un fabrikamız, modern değirmen teknolojimiz ve sıkı kalite kontrol süreçlerimizle ekmeklik ve unlu mamul üretiminde güvenilir bir tedarikçi olmaya devam ediyor.",
   },
   {
     Icon: MapPin,
     baslik: "Yerellik",
-    aciklama: "5 sektörümüzün tamamı Sivas sınırları içinde faaliyet gösteriyor; hep bu şehir için çalışıyoruz.",
+    aciklama: "6 sektörümüzün tamamı Sivas sınırları içinde faaliyet gösteriyor; hep bu şehir için çalışıyoruz.",
   },
 ];
 
@@ -140,9 +135,8 @@ function SayfaBasligi() {
           Sivas'ın Köklerinden Bugüne
         </h1>
         <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-cream-300/90">
-          Köklerimiz 1974'e, Şimşekler Grup'un resmi kuruluşu ise 1998'e
-          dayanıyor; büyürken şehrimize olan bağlılığımızdan hiç ödün
-          vermedik.
+          Şimşekler Grup'un resmi kuruluşu 2006'ya dayanıyor; büyürken
+          şehrimize olan bağlılığımızdan hiç ödün vermedik.
         </p>
       </div>
     </section>
@@ -165,7 +159,7 @@ function Yolculugumuz() {
             Yolculuğumuz
           </span>
           <h2 className="font-display mt-3 text-3xl font-bold tracking-tight text-anthracite-900 md:text-4xl">
-            1974'ten Bugüne
+            2006'dan Bugüne
           </h2>
         </div>
 

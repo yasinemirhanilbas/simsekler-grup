@@ -2,31 +2,30 @@
 
 import React, { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
-import { CalendarDays, TrendingUp, Layers, Wheat, Warehouse, Truck } from "lucide-react";
+import { CalendarDays, TrendingUp, Layers, Warehouse } from "lucide-react";
 
 /**
  * Şimşekler Grup — "Sayılarla Şimşekler Grup" İstatistik Şeridi
  *
  * Tasarım referansı: yolharitasısimseklergrup.md, Bölüm 6 (Sayfa Mimarisi), madde 3
- * - 1998'den bu yana geçen yıl (dinamik hesaplanır — site her açıldığında güncel kalır)
- * - 5 sektör
+ * - 2006'dan bu yana geçen yıl (dinamik hesaplanır — site her açıldığında güncel kalır)
+ * - 6 sektör
  * - Kart görünüme girince sayma (count-up) animasyonu
  *
  * NOT: Sadece doğrulanmış/gerçek verilere dayalı istatistikler kullanıldı.
- * Kapasite/tecrübe kartları, bu oturumda ayrı ayrı doğrulanmış rakamlara dayanıyor:
- *   - 200 ton/gün: Sivas Un'un mevcut üretim kapasitesi (simseklergrup.com.tr
- *     /sivas-un-kurumsal sayfasından, bkz. data/sektorlerData.js üstündeki not)
  *   - 22.000 ton: Balkır Lidaş'ın depolama kapasitesi (balkirlidas.com.tr ana
  *     sayfasındaki sayaç bileşeninin data-to-value niteliğinden okundu,
  *     bkz. data/sektorlerData.js üstündeki not)
- *   - 1974: Şimşekler Lojistik'in hizmete başladığı yıl — grubun 1998'deki
- *     resmi kuruluşundan bile önce başlamış (bkz. data/sektorlerData.js
- *     üstündeki not ve KurumsalSayfasi.jsx'teki Güvenilirlik değer kartı).
- *     Dinamik hesaplanır, tıpkı KURULUS_YILI gibi.
+ *
+ * GÜNCELLEME (şirketin 2026-12-05 WhatsApp talebi üzerine): Kuruluş yılı
+ * 1998 → 2006 olarak düzeltildi. 1974 tarihli "Lojistik, grubun resmi
+ * kuruluşundan önce başladı" anlatısı ve "Sivas Un Üretim Kapasitesi"
+ * (günlük kapasite) kartı, şirketin açık talebi üzerine kaldırıldı — bu
+ * oturumdaki önceki doğrulamalar artık geçerli değil, şirketin kendi
+ * güncel talimatı esas alındı.
  */
 
-const KURULUS_YILI = 1998;
-const LOJISTIK_BASLANGIC_YILI = 1974;
+const KURULUS_YILI = 2006;
 
 function useCountUp(target, { duration = 1400, startOnView = true } = {}) {
   const ref = useRef(null);
@@ -93,35 +92,20 @@ function IstatistikKarti({ Icon, target, suffix = "", label, delay = 0, format =
 
 export default function SayilarlaBiz() {
   const yilSayisi = new Date().getFullYear() - KURULUS_YILI;
-  const lojistikYilSayisi = new Date().getFullYear() - LOJISTIK_BASLANGIC_YILI;
 
   return (
     <section className="relative border-y border-anthracite-900/10 bg-cream-50 px-6 py-16 md:py-20">
-      <div className="mx-auto grid max-w-6xl grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
+      <div className="mx-auto grid max-w-4xl grid-cols-2 gap-4 sm:grid-cols-4">
         <IstatistikKarti Icon={CalendarDays} target={KURULUS_YILI} label="Kuruluş Yılı" delay={0} />
         <IstatistikKarti Icon={TrendingUp} target={yilSayisi} suffix="+" label="Yıllık Sektör Tecrübesi" delay={0.1} />
-        <IstatistikKarti Icon={Layers} target={5} label="Farklı Sektörde Faaliyet" delay={0.2} />
-        <IstatistikKarti
-          Icon={Wheat}
-          target={200}
-          suffix=" ton/gün"
-          label="Sivas Un Üretim Kapasitesi"
-          delay={0.3}
-        />
+        <IstatistikKarti Icon={Layers} target={6} label="Farklı Sektörde Faaliyet" delay={0.2} />
         <IstatistikKarti
           Icon={Warehouse}
           target={22000}
           suffix=" ton"
           label="Balkır Depolama Kapasitesi"
-          delay={0.4}
+          delay={0.3}
           format
-        />
-        <IstatistikKarti
-          Icon={Truck}
-          target={lojistikYilSayisi}
-          suffix="+"
-          label="Yıllık Lojistik Tecrübesi"
-          delay={0.5}
         />
       </div>
     </section>

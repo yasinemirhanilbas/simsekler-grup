@@ -24,19 +24,19 @@ const DEGERLER = [
     Icon: ShieldCheck,
     baslik: "Güvenilirlik",
     aciklama:
-      "Ailemizin ilk işi 1974'te başladı, Şimşekler Grup 1998'de resmen kuruldu; yarım asrı aşan bu süreklilik güvenilirliğimizin en somut kanıtı.",
+      "Şimşekler Grup 2006'da resmen kuruldu; bugün NEXUS Sivas ve Şimşekler Sigortacılık'la birlikte 6 sektörde büyümeye devam ediyoruz. Bu süreklilik, güvenilirliğimizin en somut kanıtı.",
   },
   {
     Icon: Award,
     baslik: "Kalite",
     aciklama:
-      "Sivas Un fabrikamız 10 ton/günlük üretimle başladı, bugün modern değirmen teknolojimizin somut sonucu olan 200 ton/günlük kapasiteye ulaştı.",
+      "Sivas Un fabrikamız, modern değirmen teknolojimiz ve sıkı kalite kontrol süreçlerimizle ekmeklik ve unlu mamul üretiminde güvenilir bir tedarikçi olmaya devam ediyor.",
   },
   {
     Icon: MapPin,
     baslik: "Yerellik",
     aciklama:
-      "5 sektörümüzün tamamı Sivas sınırları içinde faaliyet gösteriyor; hep bu şehir için çalışıyoruz.",
+      "6 sektörümüzün tamamı Sivas sınırları içinde faaliyet gösteriyor; hep bu şehir için çalışıyoruz.",
   },
 ];
 
@@ -69,18 +69,18 @@ export default function HakkimizdaOzeti() {
           </h2>
 
           <p className="mt-6 max-w-xl text-base leading-relaxed text-anthracite-700/90">
-            1974'te lojistikle başlayan, 1998'de Şimşekler Grup çatısı
-            altında resmileşen yolculuğumuz bugün buğday unundan lojistiğe,
-            inşaattan akaryakıt ve depoculuğa uzanan beş farklı sektörde
-            sürüyor. Büyürken şehrimize olan bağlılığımızdan ödün vermedik;
-            attığımız her adımı Sivas'a ve çalışanlarımıza değer katacak
-            şekilde attık.
+            2006'da Şimşekler Grup çatısı altında resmileşen yolculuğumuz
+            bugün buğday unundan lojistiğe, inşaattan akaryakıt, lisanslı
+            depoculuğa ve sigortacılığa uzanan altı farklı sektörde sürüyor.
+            Büyürken şehrimize olan bağlılığımızdan ödün vermedik; attığımız
+            her adımı Sivas'a ve çalışanlarımıza değer katacak şekilde attık.
           </p>
 
           <p className="mt-4 max-w-xl text-base leading-relaxed text-anthracite-700/90">
-            Sivas Un, Şimşekler Lojistik, NEXUS Sivas, Şimşekler Akaryakıt ve
-            Balkır Tarım Ürünleri çatımız altında, tek bir ortak ilkeyle
-            hareket ediyoruz: güvenilir, kaliteli ve sürdürülebilir üretim.
+            Sivas Un, Şimşekler Lojistik, NEXUS Sivas, Şimşekler Akaryakıt,
+            Balkır Tarım Ürünleri ve Şimşekler Sigortacılık çatımız altında,
+            tek bir ortak ilkeyle hareket ediyoruz: güvenilir, kaliteli ve
+            sürdürülebilir üretim.
           </p>
 
           <Link

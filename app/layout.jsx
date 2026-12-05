@@ -26,11 +26,11 @@ export const metadata = {
     template: "%s | Şimşekler Grup",
   },
   description:
-    "1998'den bu yana Sivas'ta; buğday unu, lojistik, inşaat, akaryakıt ve depoculuk sektörlerinde üretiyoruz.",
+    "2006'dan bu yana Sivas'ta; buğday unu, lojistik, inşaat, akaryakıt, lisanslı depoculuk ve sigortacılık sektörlerinde üretiyoruz.",
   openGraph: {
     title: "Şimşekler Grup | Sivas'ımızın Yükselen Değeri",
     description:
-      "1998'den bu yana Sivas'ta; buğday unu, lojistik, inşaat, akaryakıt ve depoculuk sektörlerinde üretiyoruz.",
+      "2006'dan bu yana Sivas'ta; buğday unu, lojistik, inşaat, akaryakıt, lisanslı depoculuk ve sigortacılık sektörlerinde üretiyoruz.",
     url: "https://www.simseklergrup.com.tr",
     siteName: "Şimşekler Grup",
     locale: "tr_TR",
@@ -40,7 +40,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Şimşekler Grup | Sivas'ımızın Yükselen Değeri",
     description:
-      "1998'den bu yana Sivas'ta; buğday unu, lojistik, inşaat, akaryakıt ve depoculuk sektörlerinde üretiyoruz.",
+      "2006'dan bu yana Sivas'ta; buğday unu, lojistik, inşaat, akaryakıt, lisanslı depoculuk ve sigortacılık sektörlerinde üretiyoruz.",
   },
 };
 
@@ -57,7 +57,7 @@ export const viewport = {
  * hizmet veriyor — bu yüzden tek bir üst düzey "address" yerine her alt
  * işletmenin kendi gerçek adresi ayrı ayrı tanımlandı. Un Fabrikası, grubun
  * en uzun süredir faaliyette olan üretim tesisi olduğu için üst düzey
- * Organization adresi olarak da kullanıldı (grubun kendisi 1998'de, Un
+ * Organization adresi olarak da kullanıldı (grubun kendisi 2006'da, Un
  * Fabrikası'nın kendisi ise 2007'de kuruldu — bkz. foundingDate alanları).
  * NEXUS Sivas (inşaat) için henüz bir lokasyon bilgisi verilmediğinden
  * adressiz bırakıldı.
@@ -67,7 +67,7 @@ const organizationJsonLd = {
   "@type": "Organization",
   name: "Şimşekler Grup",
   url: "https://www.simseklergrup.com.tr",
-  foundingDate: "1998",
+  foundingDate: "2006",
   address: {
     "@type": "PostalAddress",
     streetAddress: "Yenişehir, 51-Mahmut Özdemir Cd.",
@@ -95,7 +95,6 @@ const organizationJsonLd = {
     {
       "@type": "Organization",
       name: "Şimşekler Lojistik",
-      foundingDate: "1974",
       address: {
         "@type": "PostalAddress",
         streetAddress: "Yeşilyurt, Erzurum Erzincan Çevre Yolu Cd.",
@@ -106,6 +105,7 @@ const organizationJsonLd = {
       },
     },
     { "@type": "Organization", name: "NEXUS Sivas" },
+    { "@type": "Organization", name: "Şimşekler Sigortacılık" }, // TODO: marka adı ve kuruluş yılı şirket onayı bekliyor
     {
       "@type": "Organization",
       name: "Şimşekler Akaryakıt",

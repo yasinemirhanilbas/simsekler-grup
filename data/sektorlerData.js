@@ -92,21 +92,31 @@
  *     istenmiyor, randevusuz, resmi tatil hariç her gün), kalite tespiti,
  *     ELÜS düzenlenmesi, üreticinin TMO'ya satış/emanet/TÜRİB borsası
  *     seçenekleri — hepsi sitenin kendi metninden.
+ *
+ * GALERİ GÜNCELLEMESİ (şirketin 2026-12-05 WhatsApp talebi üzerine): Balkır
+ * dışındaki 5 sektöre (Sivas Un, Lojistik, NEXUS Sivas, Akaryakıt,
+ * Sigortacılık) de birer "galeri" bölümü eklendi — ancak şirketten henüz
+ * gerçek tesis/proje fotoğrafı sağlanmadığı için bu 5 sektörün galerisinde
+ * sadece üzerinde "TEMSİLİ GÖRSEL" yazan, oluşturulmuş yer tutucu görseller
+ * var (public/images/sektorler-detay/{slug}-galeri/placeholder-N.jpg).
+ * Şirketten gerçek fotoğraflar geldiğinde bu placeholder dosyalar gerçek
+ * fotoğraflarla değiştirilmeli ve altMetin alanları buna göre güncellenmeli.
+ * Balkır'ın galerisi tek istisna — zaten gerçek fotoğraflarla doluydu.
  */
 
 export const SEKTORLER_DETAY = {
   "sivas-un": {
     id: "sivas-un",
     altMarka: "Sivas Un",
-    sektorAdi: "Buğday Unu Sanayii",
+    sektorAdi: "Un Fabrikası",
     accent: "wheat",
     icon: "Wheat",
     logo: { src: "/images/logo/sivas-un-logo.png", alt: "Sivas Un logosu", genislik: 219, yukseklik: 87 },
     aciklama:
-      "2007'de kurulan fabrikamız, 10 ton/günlük üretimle başladığımız yolculukta bugün 200 ton/günlük kapasiteye ulaştı. Şimşekler Grup'un 1998'den beri süren birikimiyle, modern değirmen teknolojisi ve sıkı kalite kontrol süreçleriyle ekmeklik ve unlu mamul üretiminde güvenilir bir tedarikçi olmaya devam ediyoruz.",
+      "2007'de kurulan fabrikamız, Şimşekler Grup'un 2006'dan beri süren birikimiyle, modern değirmen teknolojisi ve sıkı kalite kontrol süreçleriyle ekmeklik ve unlu mamul üretiminde güvenilir bir tedarikçi olmaya devam ediyoruz. Sivas başta olmak üzere Kayseri, Malatya, Adana, Niğde gibi yakın illerimize ve bölge illerine sevkiyatlarımız kesintisiz sürmektedir.",
     adres: "Yenişehir, 51-Mahmut Özdemir Cd., 58000 İşhanı/Sivas Merkez/Sivas",
     ozellikler: [
-      "10 ton/günden 200 ton/güne büyüyen üretim kapasitesi",
+      "Sivas başta olmak üzere yakın ve bölge illerine düzenli sevkiyat",
       "Modern değirmen teknolojisi",
       "Sıkı kalite kontrol süreçleri",
       "Bölgesel ve ulusal dağıtım ağı",
@@ -161,6 +171,12 @@ export const SEKTORLER_DETAY = {
         gorsel: "/images/urunler/razmol.jpg",
       },
     ],
+    galeri: [
+      { gorsel: "/images/sektorler-detay/sivas-un-galeri/placeholder-1.jpg", altMetin: "Sivas Un temsili görsel — gerçek fotoğraf eklenecek" },
+      { gorsel: "/images/sektorler-detay/sivas-un-galeri/placeholder-2.jpg", altMetin: "Sivas Un temsili görsel — gerçek fotoğraf eklenecek" },
+      { gorsel: "/images/sektorler-detay/sivas-un-galeri/placeholder-3.jpg", altMetin: "Sivas Un temsili görsel — gerçek fotoğraf eklenecek" },
+      { gorsel: "/images/sektorler-detay/sivas-un-galeri/placeholder-4.jpg", altMetin: "Sivas Un temsili görsel — gerçek fotoğraf eklenecek" },
+    ],
   },
   lojistik: {
     id: "lojistik",
@@ -170,13 +186,19 @@ export const SEKTORLER_DETAY = {
     icon: "Truck",
     logo: { src: "/images/logo/simsekler-grup-logo.png", alt: "Şimşekler Grup logosu", genislik: 1760, yukseklik: 864 },
     aciklama:
-      "1974'ten bu yana, Şimşekler Grup'un resmi kuruluşundan bile önce başlayan köklü bir geçmişle, bölgesel ve ulusal ölçekte güvenilir nakliye ve dağıtım ağımızla grubumuzun ve iş ortaklarımızın ürünlerini zamanında ve güvenle ulaştırıyoruz.",
+      "Şimşekler Grup çatısı altında, bölgesel ve ulusal ölçekte güvenilir nakliye ve dağıtım ağımızla grubumuzun ve iş ortaklarımızın ürünlerini zamanında ve güvenle ulaştırıyoruz.",
     adres: "Yeşilyurt, Erzurum Erzincan Çevre Yolu Cd, 58060 Uzuntepe/Sivas Merkez/Sivas",
     ozellikler: [
-      "1974'ten bu yana kesintisiz hizmet",
+      "Uzun yıllara dayanan kesintisiz hizmet tecrübesi",
       "Bölgesel ve ulusal taşımacılık",
       "Zamanında teslimat önceliği",
       "Grup içi tedarik zincirine entegre hizmet",
+    ],
+    galeri: [
+      { gorsel: "/images/sektorler-detay/lojistik-galeri/placeholder-1.jpg", altMetin: "Şimşekler Lojistik temsili görsel — gerçek fotoğraf eklenecek" },
+      { gorsel: "/images/sektorler-detay/lojistik-galeri/placeholder-2.jpg", altMetin: "Şimşekler Lojistik temsili görsel — gerçek fotoğraf eklenecek" },
+      { gorsel: "/images/sektorler-detay/lojistik-galeri/placeholder-3.jpg", altMetin: "Şimşekler Lojistik temsili görsel — gerçek fotoğraf eklenecek" },
+      { gorsel: "/images/sektorler-detay/lojistik-galeri/placeholder-4.jpg", altMetin: "Şimşekler Lojistik temsili görsel — gerçek fotoğraf eklenecek" },
     ],
   },
   insaat: {
@@ -228,6 +250,12 @@ export const SEKTORLER_DETAY = {
         detay: "3+1 · 42 Daire · Ticari İş Alanları",
       },
     ],
+    galeri: [
+      { gorsel: "/images/sektorler-detay/insaat-galeri/placeholder-1.jpg", altMetin: "NEXUS Sivas temsili görsel — gerçek fotoğraf eklenecek" },
+      { gorsel: "/images/sektorler-detay/insaat-galeri/placeholder-2.jpg", altMetin: "NEXUS Sivas temsili görsel — gerçek fotoğraf eklenecek" },
+      { gorsel: "/images/sektorler-detay/insaat-galeri/placeholder-3.jpg", altMetin: "NEXUS Sivas temsili görsel — gerçek fotoğraf eklenecek" },
+      { gorsel: "/images/sektorler-detay/insaat-galeri/placeholder-4.jpg", altMetin: "NEXUS Sivas temsili görsel — gerçek fotoğraf eklenecek" },
+    ],
   },
   aytemiz: {
     id: "aytemiz",
@@ -244,6 +272,12 @@ export const SEKTORLER_DETAY = {
       "Sivas-Erzincan karayolu üzerinde konum",
       "Kesintisiz istasyon hizmeti",
       "Güvenilir marka iş birliği",
+    ],
+    galeri: [
+      { gorsel: "/images/sektorler-detay/aytemiz-galeri/placeholder-1.jpg", altMetin: "Şimşekler Akaryakıt temsili görsel — gerçek fotoğraf eklenecek" },
+      { gorsel: "/images/sektorler-detay/aytemiz-galeri/placeholder-2.jpg", altMetin: "Şimşekler Akaryakıt temsili görsel — gerçek fotoğraf eklenecek" },
+      { gorsel: "/images/sektorler-detay/aytemiz-galeri/placeholder-3.jpg", altMetin: "Şimşekler Akaryakıt temsili görsel — gerçek fotoğraf eklenecek" },
+      { gorsel: "/images/sektorler-detay/aytemiz-galeri/placeholder-4.jpg", altMetin: "Şimşekler Akaryakıt temsili görsel — gerçek fotoğraf eklenecek" },
     ],
   },
   balkir: {
@@ -315,6 +349,28 @@ export const SEKTORLER_DETAY = {
       etiket: "balkirlidas.com.tr",
     },
   },
+  sigortacilik: {
+    // TODO: Taslak sektör — şirketten gerçek açıklama metni, adres/iletişim
+    // bilgisi ve marka adı onayı bekleniyor. Şimdilik yer tutucu içerikle
+    // eklendi (şirketin 2026-12-05 WhatsApp talebi üzerine).
+    id: "sigortacilik",
+    altMarka: "Şimşekler Sigortacılık",
+    sektorAdi: "Sigortacılık",
+    accent: "wheat",
+    icon: "ShieldCheck",
+    logo: { src: "/images/logo/simsekler-grup-logo.png", alt: "Şimşekler Grup logosu", genislik: 1760, yukseklik: 864 },
+    aciklama:
+      "Sigortacılık alanındaki hizmetlerimize dair detaylı içerik hazırlanıyor — yakında burada yer alacak.",
+    ozellikler: [
+      "İçerik, şirket onayının ardından eklenecek",
+    ],
+    galeri: [
+      { gorsel: "/images/sektorler-detay/sigortacilik-galeri/placeholder-1.jpg", altMetin: "Şimşekler Sigortacılık temsili görsel — gerçek fotoğraf eklenecek" },
+      { gorsel: "/images/sektorler-detay/sigortacilik-galeri/placeholder-2.jpg", altMetin: "Şimşekler Sigortacılık temsili görsel — gerçek fotoğraf eklenecek" },
+      { gorsel: "/images/sektorler-detay/sigortacilik-galeri/placeholder-3.jpg", altMetin: "Şimşekler Sigortacılık temsili görsel — gerçek fotoğraf eklenecek" },
+      { gorsel: "/images/sektorler-detay/sigortacilik-galeri/placeholder-4.jpg", altMetin: "Şimşekler Sigortacılık temsili görsel — gerçek fotoğraf eklenecek" },
+    ],
+  },
 };
 
-export const SEKTOR_SIRASI = ["sivas-un", "lojistik", "insaat", "aytemiz", "balkir"];
+export const SEKTOR_SIRASI = ["sivas-un", "lojistik", "insaat", "aytemiz", "balkir", "sigortacilik"];

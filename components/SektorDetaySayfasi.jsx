@@ -4,7 +4,7 @@ import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { Wheat, Truck, Forklift, Fuel, Warehouse, CircleCheck, ArrowRight, MapPin, ExternalLink, Instagram, Globe, Phone, Building2, Mail, HandCoins } from "lucide-react";
+import { Wheat, Truck, Forklift, Fuel, Warehouse, ShieldCheck, CircleCheck, ArrowRight, MapPin, ExternalLink, Instagram, Globe, Phone, Building2, Mail, HandCoins } from "lucide-react";
 import Header from "./Header";
 import Footer from "./Footer";
 import UrunlerKatalogu from "./UrunlerKatalogu";
@@ -34,7 +34,7 @@ function sektorGorselYolu(slug) {
  * sayfasını üretir — 5 ayrı dosya yerine tek, bakımı kolay bir bileşen.
  */
 
-const IKONLAR = { Wheat, Truck, Forklift, Fuel, Warehouse };
+const IKONLAR = { Wheat, Truck, Forklift, Fuel, Warehouse, ShieldCheck };
 
 const ACCENT_CLASSES = {
   wheat: {
